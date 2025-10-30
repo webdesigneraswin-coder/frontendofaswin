@@ -1,0 +1,386 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppinz, "Poppins Placeholder", sans-serif;
+
+}
+
+@font-face {
+    font-family: "A2Beckett-Bold";
+    src: url("https://db.onlinewebfonts.com/t/f7b263c72b7b7e30c65e87127a08c6e3.eot");
+    src: url("https://db.onlinewebfonts.com/t/f7b263c72b7b7e30c65e87127a08c6e3.eot?#iefix")format("embedded-opentype"),
+        url("https://db.onlinewebfonts.com/t/f7b263c72b7b7e30c65e87127a08c6e3.woff2")format("woff2"),
+        url("https://db.onlinewebfonts.com/t/f7b263c72b7b7e30c65e87127a08c6e3.woff")format("woff"),
+        url("https://db.onlinewebfonts.com/t/f7b263c72b7b7e30c65e87127a08c6e3.ttf")format("truetype"),
+        url("https://db.onlinewebfonts.com/t/f7b263c72b7b7e30c65e87127a08c6e3.svg#A2Beckett-Bold")format("svg");
+}
+
+@font-face {
+    font-family: 'Satoshi-Regular';
+    src: url('../fonts/Satoshi-Regular.woff2') format('woff2'),
+        url('../fonts/Satoshi-Regular.woff') format('woff'),
+        url('../fonts/Satoshi-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-display: swap;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: sundown;
+    src: url("./fonts/NeueHaasDisplayMediu.ttf");
+}
+
+@font-face {
+    font-family: Poppinz;
+    src: url("./fonts/Poppins-Light.ttf");
+
+}
+
+@font-face {
+    font-family: Poppinzbold;
+    src: url("./fonts/Poppins-Regular.ttf");
+
+}
+
+@font-face {
+    font-family: Poppinzultrabold;
+    src: url("./fonts/Poppins-SemiBold.ttf");
+
+}
+
+html,
+body {
+  
+    width: 100%;
+    color: white;
+    background-color: black;
+}
+
+main {
+    background-color: black;
+}
+.imgdiv h1{
+    font-size: 1.4em;
+}
+.page1 {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 0vw 2vw;
+    background-color: #000000;
+}
+
+nav {
+  
+    padding: 1vw 2vw;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+
+}
+
+
+
+.imgdiv {
+    width: 100%;
+    height: auto;
+}
+
+.nav-part2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 7vw;
+    width: 100%;
+}
+
+.nav-part2 h4 a {
+
+    color: white;
+}
+
+.nav-part2 h4 {
+    text-decoration: none;
+    font-size: 1em;
+    transition-delay: 0s;
+    transition-duration: .4s;
+    transition-property: color;
+    transition-timing-function: cubic-bezier(.5, 0, .88, .77);
+    text-transform: capitalize;
+
+
+
+
+}
+
+.nav-part2 h4:hover {
+    color: #a2a2a2;
+    text-decoration: underline;
+    offset: 4px;
+    text-decoration-thickness: 2px;
+}
+
+.arrow {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #ffffff;
+}
+
+.arrow svg {
+    color: #0055ff;
+    font-weight: 800;
+    font-size: 19px;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+nav button {
+    padding: 6px;
+    border-radius: 50px;
+    color: #ffffff;
+    font-weight: 200;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    overflow: hidden;
+    text-align: center;
+    text-transform: capitalize;
+    position: relative;
+    font-size: 15px;
+    transition: all 0.4s ease;
+    background-color: #0055ff;
+}
+
+.setup {
+    display: flex;
+    width: 100%;
+    justify-content: end;
+    align-items: center;
+}
+
+
+
+
+
+.circle-btn::before {
+    content: "";
+    width: 20px;
+    height: 20px;
+    border: 4px solid #fff;
+    border-radius: 50%;
+}
+.circle-btn {
+    width: 48px;
+    height: 48px;
+    background: #0066ff;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    display: flex
+;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    outline: none;
+}
+
+
+@media (max-width:768px) {
+
+
+    .setup {
+        display: none;
+    }
+
+
+
+
+
+
+
+    .hamburger {
+        width: 40px;
+        height: 40px;
+
+        background-color: #0055ff;
+        border-radius: 10px;
+    }
+    .hhh h1 {
+        font-size: 2.66em;
+    }
+.contact-section  {
+    padding: 2vw 3vw;}
+
+ 
+  .hr input {
+    padding: 3vw 2vw;}
+
+
+
+}
+
+@media (max-width:1024px) {
+    .nav-part2 {
+        position: fixed;
+        top: -100%;
+        right: 0;
+        width: 70%;
+        height: 100vh;
+        background: rgb(0, 0, 0);
+        z-index: 666;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transition: 1s ease all;
+        box-shadow: -10px 0 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .nav-part2.active {
+
+        top: 0;
+
+    }
+
+    .setup {
+        display: none;
+    }
+
+    .hamburger {
+        width: 40px;
+        z-index: 11;
+        z-index: 777;
+        height: 40px;
+
+        background-color: #0055ff;
+        border-radius: 10px;
+    }
+
+
+    .hamburger {
+        display: block;
+    }
+
+
+
+}
+.actinput{
+    font-size: 1em;
+    border: 1px solid #d4d4d4;
+    outline: none;
+    width: 100%;
+
+    text-transform: capitalize;
+    border-radius: 7px;
+    flex-direction: column;
+    height: auto;
+    display: flex;
+    gap: 1em;
+    padding: 3.4vw 2vw;
+}
+
+.page10 {
+    width: 100%;
+    padding: 4vw 2vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #000000;
+    gap: 6em;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: rgb(255, 255, 255);
+}
+
+    .hhh h1 {
+        font-size: 2.66em;
+    }
+
+.ppp p {
+    font-size: 1.2em;
+    font-weight: 900;
+    color: #7c7c7c;
+}
+
+.start {
+    width: 100%;
+    height: auto;
+    /* background-color: yellow; */
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+}
+
+.contact-section {
+
+    width: 100%;
+    height: 55vh;
+    /* align-items: center; */
+    display: flex;
+    flex-direction: column;
+    padding: 2vw 1vw;
+    justify-content: center;
+
+    /* background-color: red; */
+}
+
+.hr input {
+    padding: 1vw 2vw;
+    font-size: 1em;
+    border: 1px solid #d4d4d4;
+    outline: none;
+    width: 100%;
+
+    text-transform: capitalize;
+    border-radius: 7px;
+    flex-direction: column;
+    height: auto;
+    display: flex;
+    gap: 1em;
+}
+
+input:active {
+    color: #0099ff;
+}
+
+.secmn {
+    width: 100%;
+    flex-direction: column;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    gap: 1.5em;
+
+}
+
+.secmn p {
+    font-size: 1em;
+    font-weight: 900;
+}
+
+.secmn button {
+    width: 100%;
+    height: 8vh;
+    outline: none;
+    border-radius: 8px;border: none;
+    font-size: 1.4em;
+    background-color: blue;
+    text-transform: capitalize;
+    color: white;
+
+
+}
